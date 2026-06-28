@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+    <div class="header">
+      <nav class="navbar navbar-expand-sm "  id="navbar1">
+
+  <div class="container-fluid">
+     <h3 style="font-family: serif; font-size: xx-large; font-weight: bold;">THE JINGLE <span style="color: crimson;">BALL</span></h3>
+    <ul class="navbar-nav justify-content-left">
+      <li class="nav-item m-3">
+        <a class="nav-link" href="#" style="color: red; text-decoration: underline;">Home</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="about.html" style="color: white;">About</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="shop.html" style="color: white;">Shop</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="contact.html" style="color: white;">Contact</a>
+      </li>
+       <li class="nav-item m-3">
+        <a class="nav-link" href="#"><i class="fa-solid fa-user"  onmouseover="loginshow()"   style="color: white;"></i></a>
+      </li>
+       <li class="nav-item m-3">
+        <a class="nav-link" href="#"><i class="fa-regular fa-heart"  style="color: white;">
+       <span class="badge bg-danger rounded-pill text-white">50</span></i></a>
+      </li>
+    </ul>
+  </div>
+      </nav>
+        <nav class="navbar navbar-expand-sm "  id="navbar2">
+
+  <div class="container-fluid">
+     <h3 style="font-family: serif; font-size: xx-large; font-weight: bold;">THE JINGLE <span style="color: crimson;">BALL</span></h3>
+    <ul class="navbar-nav justify-content-left">
+      <li class="nav-item m-3">
+        <a class="nav-link" href="#" style="color: red; text-decoration: underline;">Home</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="about.html" style="color: white;">About</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="shop.html" style="color: white;">Shop</a>
+      </li>
+      <li class="nav-item m-3">
+        <a class="nav-link" href="contact.html" style="color: white;">Contact</a>
+      </li>
+       <li class="nav-item m-3">
+        <a class="nav-link" href="#"><i class="fa-solid fa-user"  onmouseover="loginshow()"   style="color: white;"></i></a>
+      </li>
+       <li class="nav-item m-3">
+        <a class="nav-link" href="#"><i class="fa-regular fa-heart"  style="color: white;">
+       <span class="badge bg-danger rounded-pill text-white">50</span></i></a>
+      </li>
+    </ul>
+  </div>
+      </nav>
+        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+         <div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+     </div>
+     <div class="carousel-inner">
+    <div class="carousel-item active">
+        <div class="carousel-caption" style="margin-bottom: 150px;">
+        <img src="img/bg img1.png">
+      </div>  
+        <img src="img/bg-1.jpg" width="100%" height="600px">
+          <a href="shop.html"><button style="background-color: red; color: white; border-radius: 10px; border: none;position: relative; bottom: 100px; left: 600px; padding: 10px; width: 100px;">Shop Now</button></a>
+    </div>
+          <div class="carousel-item">
+       <div class="carousel-caption" style="margin-bottom: 150px;">
+        <img src="img/bg img2.png">
+      </div>  
+        <img src="img/bg-2.jpg" width="100%" height="600px">
+ <a href="shop.html"><button style="background-color: red; color: white; border-radius: 10px; border: none;position: relative; bottom: 100px; left: 600px; padding: 10px; width: 100px;">Shop Now</button></a>
+    </div>
+    <div class="carousel-item">
+       <div class="carousel-caption" style="margin-bottom: 150px;">
+        <img src="img/bg img3.png" style="width: 400px;">
+      </div>  
+        <img src="img/bg-3.jpg" width="100%" height="600px">
+        <a href="shop.html"><button style="background-color: red; color: white; border-radius: 10px; border: none;position: relative; bottom: 100px; left: 600px; padding: 10px; width: 100px;">Shop Now</button></a>
+    </div>
+     </div>
+       <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+    </div>
+    <div class="login" id="login1">
+    <h6>SIGN IN </h6>
+    <p style="color:red;">Create New Account</p>
+    <p>UserName or Login</p>
+    <input type="text" placeholder="UserName"  class="input1">
+    <input type="text" placeholder="Password" class="input2">
+    <button type="button" id="submit1" onclick="submit()">submit</button>
+  </div>
+<div class="body1">
+  <div class="body-img1" style="position: relative; left: 600px;">
+       <img src="img/body img1.png" width="100" height="100">
+  </div>
+  <h2  style="text-align: center;">Shop By Category</h2>
+  <div class="bodyimgs">
+    <img src="img/body2.png" width="100px" height="100px" style="margin-right: 150px; margin-left: 70px;">
+    <img src="img/body3.png" width="100px" height="100px" style="margin-right: 150px;">
+    <img src="img/body4.png" width="100px" height="100px" style="margin-right: 150px;">
+  
+    <img src="img/body5.png" width="100px" height="100px" style="margin-right: 150px;">
+  
+    <img src="img/body6.png" width="100px" height="100px" style="margin-right: 150px;">
+  </div>
+  <div class="bodyimgstext">
+    <div class="row">
+      <div class="col" style="margin-left: 70px;">
+           <h5>Toys</h5>
+    <p>8products</p>
+      </div>
+      <div class="col">
+            <h5>Tools & Parts</h5>
+    <p>10products</p>
+      </div>
+      <div class="col">
+          <h5>Sports & Outdoors</h5>
+    <p>11products</p>
+      </div>
+      <div class="col">
+       <h5>Food & Grocery</h5>
+    <p>14products</p>
+      </div>
+      <div class="col">
+         <h5>Clothing</h5>
+    <p>8products</p>
+      </div>
+    </div>
+  </div>
+  <div class="products">
+    <img src="img/body img1.png"  style="position: relative; left: 650px;">
+    <h2 style="text-align: center;">our products</h2>
+    <div class="row2" id="productsname">
+      <div class="row">
+      <div class="col" style="margin-left: 70px;">
+        <button onclick="showproducts1()">christmas</button>
+      </div>
+      <div class="col">
+        <button onclick="showproducts2()" >Occasion</button>
+      </div>
+      <div class="col">
+        <button onclick="showproducts3()">Brithday</button>
+      </div>
+      <div class="col">
+        <button onclick="showproducts4()">Wedding & Anniversary</button>
+      </div>
+      <div class="col">
+        <button onclick="showproducts5()">Corporate</button>
+      </div>
+    </div>
+    </div>
+        <div class="row1" id="products1">
+          <div class="col">
+            <img src="img/pr-1.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button onclick="addcart()">Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-2.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-3.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-4.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" id="products2">
+          <div class="col">
+            <img src="img/pr-4.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-5.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-7.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-8.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" id="products3">
+          <div class="col">
+            <img src="img/pr-10.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button onclick="addcart()">Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-11.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-12.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-13.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" id="products4">
+          <div class="col">
+            <img src="img/pr-14.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-15.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-16.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-17.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" id="products5">
+          <div class="col">
+            <img src="img/pr-1.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-2.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-3.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-4.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+  </div>
+  <div class="offer">
+    <img src="img/offer5-img" width="100%" height="700px">
+  </div>
+  <div class="feature-products">
+   <img src="img/body img1.png"  style="position: relative; left: 650px;">
+   <h2 style="text-align: center;">Featured Products</h2>
+        <div class="row1" >
+          <div class="col">
+            <img src="img/pr-4.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-5.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-7.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-8.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" >
+          <div class="col">
+            <img src="img/pr-10.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-11.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-12.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-13.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1" >
+          <div class="col">
+            <img src="img/pr-14.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-15.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-16.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-17.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="row1">
+          <div class="col">
+            <img src="img/pr-1.jpg" width="300px" height="300px" style="margin-left: 20px;">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-2.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Money clip</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-3.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Rare love</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+           <div class="col">
+            <img src="img/pr-4.jpg" width="300px" height="300px">
+            <p>Market Price</p>
+            <h6>Acid serum</h6>
+            <P>$177</P>
+            <button>Add Cart</button>
+          </div>
+        </div>
+        <div class="latest">
+           <img src="img/body img1.png"  style="position: relative; left: 650px;">
+           <h2 style="text-align: center;">Latest News</h2>
+           <div class="latest-imgs">
+           <img src="img/latest-img1.jpg"  width="400px" height="330px" style="margin-left: 60px;" class="latestimg1">
+           <img src="img/latest-img2.jpg"  width="400px" height="330px" class="latestimg2">
+           <img src="img/latest-img3.jpg"  width="400px" height="330px" class="latestimg3">
+           </div>
+           <div class="latest-text">
+            <div class="row">
+              <div class="col" style="margin-left: 60px;">
+                <p><span  style="color: crimson;">other</span> .  Demember  .  by admin</p>
+                <h6>Once Drawn a Time in America</h6>
+                <p>Ac haca ullamcorper donec ante habi tasse donec imperdiet eturpis varius per a augue magna hac. Nec hac et vestibulum…</p>
+              
+              <button>Read More</button>
+              </div>
+              <div class="col">
+                <p><span  style="color: crimson;">other</span>  .  Demember  .  by admin</p>
+                <h6>A Bird in the Hand Is Worth Drew in the Bush</h6>
+                <p>Ac haca ullamcorper donec ante habi tasse donec imperdiet eturpis varius per a augue magna hac. Nec hac et vestibulum…</p>
+             
+              <button>Read More</button>
+              </div>
+              <div class="col">
+                <p><span  style="color: crimson;">other</span>  .  Demember  .  by admin</p>
+                <h6>Like a Chicken With Knits Head Cut Off</h6>
+                <p>Ac haca ullamcorper donec ante habi tasse donec imperdiet eturpis varius per a augue magna hac. Nec hac et vestibulum…</p>
+              
+               <button>Read More</button>
+              </div>
+            </div>
+           </div>
+        </div>
+        <div class="footer" >
+          <hr>
+          <div class="row">
+            <div class="col">
+              <h6>CALL TO ORDER</h6>
+              <h2>1-900-234-000</h2>
+              <p>All-in-one WooCommerce WordPress Theme is a specific, clean, minimal and ultimate theme.</p>
+              <h6>Address: <span style="color: crimson;">947 Clare Point, Western Sahar</span></h6>
+            </div>
+            <div class="col">
+              <h6>ACCOUNTS</h6>
+              <p>Order Status</p>
+              <p>Shipping</p>
+              <p>Catlog</p>
+              <p>Returns</p>
+              <p>Contacts Us</p>
+            </div>
+            <div class="col">
+              <h6>WHO WE ARE</h6>
+              <p>About Us</p>
+              <p>Our Guaranter</p>
+              <p>Good Works</p>
+              <p>Careers</p>
+              <p>Tax Notice</p>
+            </div>
+            <div class="col">
+              <h6>CUSTOMER SERVICE</h6>
+              <p>Order Status</p>
+              <p>Shipping</p>
+              <p>Catlog</p>
+              <p>Returns</p>
+              <p>Contacts Us</p>
+            </div>
+            <div class="col">
+            <img src="img/footer-img.jpg" width="200px" height="200px">
+          </div>
+        </div>
+        </div>
+        <div class="footer2">
+          <div class="row">
+            <div class="col">
+              <i class="fa-solid fa-paper-plane" style="margin-left: 50px;" ></i>
+            </div>
+              <div class="col">
+                    <h5>SIGN UP TO NEWSLETTERS</h5>
+              </div>
+            <div class="col">
+              <input type="email" placeholder="Your Email" >
+            </div>
+              <div class="col">
+                   <button>Subrcibe</button>
+              </div>
+         <div class="col">
+           <h6>KEEP IN TOUCH</h6>
+         </div>
+            <div class="col">
+                 <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-whatsapp"></i>
+            </div>
+        </div>
+        <h6 style="text-align: center; margin-top: 30px;">Copyright © 2022 ekommart. All Rights Reserved.</h6>
+        </div>
+  </div>
+</div>
+</body>
+</html>
